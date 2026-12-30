@@ -1,14 +1,14 @@
 # 2027 US Operations, Supply Chain & Logistics Jobs: Remote (US)
 
 <p align="center">
-  <img src="https://img.shields.io/badge/60%20US%20Jobs-2563EB?style=for-the-badge" alt="60 US Jobs">
+  <img src="https://img.shields.io/badge/67%20US%20Jobs-2563EB?style=for-the-badge" alt="67 US Jobs">
   <img src="https://img.shields.io/badge/Updated-2026--12--30-10B981?style=for-the-badge" alt="Updated 2026-12-30">
   <a href="https://corebox.fyi/go/job-autofill?s=2027-Operations-Supply-Chain-Jobs&utm_source=github&utm_medium=subpage_badge&utm_campaign=2027-Operations-Supply-Chain-Jobs&utm_content=remote">
     <img src="https://img.shields.io/badge/Chrome%20Extension-1--Click%20Autofill%20%26%20ATS%20Match-0B2299?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Job Autofill Chrome Extension">
   </a>
 </p>
 
-[Back to 2027 US Operations, Supply Chain & Logistics Jobs](README.md) · [Closed & Archived](ARCHIVE.md) · [All OpenJobLists Lists](https://github.com/OpenJobLists) · *Last synced: 2026-12-30 18:25 UTC*
+[Back to 2027 US Operations, Supply Chain & Logistics Jobs](README.md) · [Closed & Archived](ARCHIVE.md) · [All OpenJobLists Lists](https://github.com/OpenJobLists) · *Last synced: 2026-12-30 18:34 UTC*
 
 ---
 
@@ -17,10 +17,12 @@
 
 | Company | Position | Location | Salary | Apply | Age |
 |---|---|---|---|---|---|
+| <strong>Planettechnologies</strong> | Senior IT Project Manager | Remote, US | - | <a href="https://jobs.lever.co/planettechnologies/91cc1a74-2c3a-47b5-9b9e-52c770a770db"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 20d |
 | <strong>Commure</strong> | Customer Operations Lead, Elaborate | Mountain View, CA +1 (Remote) | $120k–$160k | <a href="https://jobs.ashbyhq.com/Commure/dc5369c5-4e0a-47fd-8f95-47b4277b4003/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 21d |
 | <a href="https://elevenlabs.io"><strong>ElevenLabs</strong></a> | Billing Operations Manager | New York, NY (Remote) | - | <a href="https://jobs.ashbyhq.com/ElevenLabs/a2910e63-1dcc-4da2-a8ee-bc2a044e4613/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 22d |
 | <strong>Jerry.ai</strong> | Senior Associate, Business Operations (growth-stage startup) | New York, NY +4 (Remote) | $140k–$160k | <a href="https://jobs.ashbyhq.com/Jerry.ai/56f70309-cb0e-4fe5-a83a-b068a410894f/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 22d |
 | <strong>Jerry.ai</strong> | Senior Manager, Business Operations (growth-stage startup) | New York, NY +4 (Remote) | $200k–$230k | <a href="https://jobs.ashbyhq.com/Jerry.ai/19deaf17-0926-482b-8d46-e851dc79dc91/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 22d |
+| <strong>Pivotenergy</strong> | Solar Development Engineer I | Denver, CO +3 (Remote) | $80k–$100k | <a href="https://jobs.lever.co/pivotenergy/d7063652-ef26-4d2b-9367-d52d549ca98c"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 22d |
 | <strong>Equip</strong> | Lead Caregiver Coach | Remote, US | $75k–$85k | <a href="https://jobs.ashbyhq.com/equip/d614debd-cd0d-4e78-ac20-3e563510797d/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 23d |
 | <strong>Clera</strong> | Operations Associate | Salt Lake City, UT (Remote) | $55k–$65k | <a href="https://jobs.ashbyhq.com/Clera/e6cccb84-cf66-4d23-a224-e30110406430/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 24d |
 | <strong>Clera</strong> | Operations Lead | New York, NY (Remote) | $180k–$220k | <a href="https://jobs.ashbyhq.com/Clera/41b2d19f-c8d2-4596-ac55-ab8b7850aac7/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 24d |
@@ -38,6 +40,7 @@
 | <strong>Jerry.ai</strong> | Recruiting Operations Associate (contract to hire) | Boston, MA +5 (Remote) | $55k–$75k | <a href="https://jobs.ashbyhq.com/Jerry.ai/40c6460c-0c16-4372-b062-5631e4bf9dc0/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 40d |
 | <strong>Jerry.ai</strong> | Recruiting Operations Specialist (contract to hire) | Austin, TX +6 (Remote) | $55k–$75k | <a href="https://jobs.ashbyhq.com/Jerry.ai/7b41e022-f5ba-4ac4-9878-7d972f84f92b/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 40d |
 | <strong>Nooks</strong> | Financial Operations Manager | United States (Remote) | $140k–$170k | <a href="https://jobs.ashbyhq.com/nooks/5030e533-e5a1-4ef0-8657-3129177e34a7/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 41d |
+| <strong>Pivotenergy</strong> | Director, Energy Storage Modeling & Design | Denver, CO +2 (Remote) | $160k–$190k | <a href="https://jobs.lever.co/pivotenergy/605b09b6-c362-4f5d-9391-275ce3e55e79"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 41d |
 | <strong>Brainbaselabs</strong> | Chief of Staff | San Francisco, CA (Remote) | - | <a href="https://jobs.ashbyhq.com/brainbaselabs/f7ef211c-d662-46e5-ace1-3ff912ac8077/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 42d |
 | <strong>Deepgram</strong> | People AI Operations Specialist | Remote, US +3 | $110k–$150k | <a href="https://jobs.ashbyhq.com/Deepgram/dbf72159-6a8f-4825-ae7c-124cfda76de4/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 42d |
 | <strong>Centerfield</strong> | Manager, Media Buying | Remote, US | $110k–$125k | <a href="https://jobs.ashbyhq.com/centerfield/4b4345e1-664d-4c54-b9e2-4c8f466d0987/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 43d |
@@ -45,6 +48,8 @@
 | <strong>Corvus Robotics</strong> | Deployment Program Manager | Remote, US +1 | $110k–$140k | <a href="https://jobs.ashbyhq.com/corvus-robotics/fe9c1506-d653-4caa-bb39-6923aa7d3c16/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 43d |
 | <strong>Kong</strong> | Director Partner Programs & Operations Manager | California +4 (Remote) | $150k–$220k | <a href="https://jobs.ashbyhq.com/kong/1fe23d0a-eed1-4f44-a821-e289e4b89b91/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 43d |
 | <strong>Pebl</strong> | Strategy and Operations Manager | United States (Remote) | $120k–$140k | <a href="https://jobs.ashbyhq.com/pebl/4a6f6195-b43f-431b-9aa1-4d8d8591de28/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 43d |
+| <strong>3Y Health</strong> | Corporate & Integration Operations Associate | Remote, US | $50k–$80k | <a href="https://jobs.ashbyhq.com/3y-health/9b10b860-a380-4415-93af-8b0b54f6fcda/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 44d |
+| <strong>3Y Health</strong> | Integration Associate, Clinic Acquisitions | Remote, US | $50k–$80k | <a href="https://jobs.ashbyhq.com/3y-health/c3fc1efd-8259-46e1-82f1-ed656e3d7fcc/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 44d |
 | <strong>Eliseai</strong> | Asset Management Consultant \| Housing | New York, NY (Remote) | - | <a href="https://jobs.ashbyhq.com/EliseAI/5253b19c-aeaa-4f9a-9950-0d8f0896352f/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 45d |
 | <strong>Aerovect</strong> | Buyer/Planner | Remote (Detroit, MI) | $60k–$80k | <a href="https://jobs.ashbyhq.com/AeroVect/ce98e046-24d3-4bdc-b376-423dcc0f7f5d/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 46d |
 | <a href="https://ramp.com"><strong>Ramp</strong></a> | Risk Operations Specialist, Onboarding | New York, NY +1 (Remote) | $100k–$155k | <a href="https://jobs.ashbyhq.com/ramp/55bd9ab4-8edc-4493-b577-4277ad2f9ae6/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 48d |
@@ -55,6 +60,7 @@
 | <strong>Equip</strong> | IT Operations Specialist | Remote, US | $81k–$90k | <a href="https://jobs.ashbyhq.com/equip/829ff280-4d61-4b23-a754-af75e1282203/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 56d |
 | <a href="https://ramp.com"><strong>Ramp</strong></a> | Senior Manager, Customer Experience Strategy & Operations | New York, NY +1 (Remote) | $175k–$250k | <a href="https://jobs.ashbyhq.com/ramp/fe280d10-4258-420a-b0bb-0dc9021bd803/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 56d |
 | <strong>Glia</strong> | Renewals and Commercial Operations Manager | Remote, US | - | <a href="https://jobs.ashbyhq.com/glia/da873522-8675-4ccb-bb62-4b38f04cbe55/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 57d |
+| <strong>Angi</strong> | Account Partner, Large Pro Partnerships | Remote, US | - | <a href="https://jobs.ashbyhq.com/angi/41da47a6-ed2b-4ceb-8abb-4cb0f77a3bad/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 61d |
 | <strong>Equip</strong> | Lifecycle Operations Associate, Patient Engagement | Remote, US | $68k–$75k | <a href="https://jobs.ashbyhq.com/equip/9ec50e5b-2893-40fb-9501-f4de801d5946/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 62d |
 | <strong>Collective</strong> | Member Success Manager | United States (Remote) | $85k–$100k | <a href="https://jobs.ashbyhq.com/collective/fbc250e3-108b-4daa-93a9-0235bd7b5dab/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 64d |
 | <strong>Centerfield</strong> | Sr. Business Analyst | Remote, US | $95k–$115k | <a href="https://jobs.ashbyhq.com/centerfield/41d3c0b1-eaf5-40e8-9657-3ac8410d4c06/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 65d |
@@ -67,6 +73,7 @@
 | <strong>Fluidstack</strong> | Sourcing Manager, Steel | Austin, TX +3 (Remote) | $199k–$262k | <a href="https://jobs.ashbyhq.com/fluidstack/0ffeff80-920e-4701-86ba-da07d2a6d7cc/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 76d |
 | <strong>Collective</strong> | Member Resolutions Lead | United States (Remote) | $165k–$200k | <a href="https://jobs.ashbyhq.com/collective/6c3bee0a-41ae-490b-b281-d06632d30f39/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 81d |
 | <strong>Equip</strong> | Director, Business Operations | Remote, US | $140k–$175k | <a href="https://jobs.ashbyhq.com/equip/379a71b4-7e08-4c7d-8e25-3ff4867d9447/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 81d |
+| <strong>Angi</strong> | Associate Director, Principal Partnerships | Remote, US | - | <a href="https://jobs.ashbyhq.com/angi/483ec282-3455-4ade-9e51-dc7179d67ad3/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 83d |
 | <strong>Dailypay</strong> | Lead Product Operations Manager (Data) | New York, NY +1 (Remote) | $136k–$209k | <a href="https://jobs.ashbyhq.com/dailypay/f2fc3cc8-bb3f-4b71-a154-9ed35f2af96d/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 86d |
 | <strong>Lambda</strong> | Principal Data Center Supply Chain Lead | San Jose, CA +3 (Remote) | $211k–$331k | <a href="https://jobs.ashbyhq.com/Lambda/d0cb9da4-94e2-491f-8f4f-c2bb1425f698/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 91d |
 | <strong>Fluidstack</strong> | Construction Project Manager | New York, NY +1 (Remote) | $200k–$253k | <a href="https://jobs.ashbyhq.com/fluidstack/18af0603-cead-4bca-8dd0-0b95ea6a2cf8/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 92d |
